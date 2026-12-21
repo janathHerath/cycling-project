@@ -89,9 +89,6 @@ export function ActivitiesSection() {
             From thrilling water sports to peaceful nature walks, discover a world of experiences
           </p>
         </div>
-
-
-
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {activities.map((activity) => (
             <Card
